@@ -1,1 +1,1 @@
-Welcome to the slurm_tools wiki!
+A simple python module with examples that help to create self-submitting python scripts.
